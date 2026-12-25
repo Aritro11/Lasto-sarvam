@@ -1,0 +1,21 @@
+# Local hackathon notes (do not commit)
+HACKATHON_SARVAM.md
+
+# Secrets & environment
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local SQLite & uploaded test screenshots (keep personal payment data out of git)
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
